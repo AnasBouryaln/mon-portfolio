@@ -1,0 +1,41 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .profile-bg { fill: #0f2c4c; }
+      .profile-head { fill: #d4a574; }
+      .profile-hair { fill: #1a1a1a; }
+      .profile-eye { fill: white; }
+      .profile-iris { fill: #4a7c59; }
+      .profile-pupil { fill: black; }
+    </style>
+  </defs>
+  
+  <!-- Fond -->
+  <rect class="profile-bg" width="200" height="200" rx="12"/>
+  
+  <!-- Cheveux -->
+  <ellipse class="profile-hair" cx="100" cy="50" rx="50" ry="45"/>
+  <rect class="profile-hair" x="50" y="40" width="100" height="40"/>
+  
+  <!-- Tête -->
+  <circle class="profile-head" cx="100" cy="95" r="38"/>
+  
+  <!-- Yeux -->
+  <circle class="profile-eye" cx="85" cy="85" r="6"/>
+  <circle class="profile-eye" cx="115" cy="85" r="6"/>
+  <circle class="profile-iris" cx="85" cy="85" r="4"/>
+  <circle class="profile-iris" cx="115" cy="85" r="4"/>
+  <circle class="profile-pupil" cx="85" cy="85" r="2"/>
+  <circle class="profile-pupil" cx="115" cy="85" r="2"/>
+  
+  <!-- Nez -->
+  <line x1="100" y1="85" x2="100" y2="100" stroke="#c9975d" stroke-width="1"/>
+  
+  <!-- Bouche -->
+  <path d="M 85 110 Q 100 115 115 110" stroke="#d17a7a" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Cou et costume -->
+  <rect class="profile-bg" x="75" y="130" width="50" height="30" rx="4"/>
+  <polygon points="50,160 100,140 150,160 150,200 50,200" class="profile-bg" opacity="0.95"/>
+  <polygon points="100,140 92,155 108,155" fill="white" opacity="0.8"/>
+</svg>
